@@ -1,0 +1,22 @@
+<view class="page">
+<view class="headerBar">
+<text class="headerTitle">Service Tracker</text>
+<view class="headerBtns">
+</view>
+</view>
+<view class="card">
+<text class="h1">Service With Heart</text>
+<text class="h2">
+Service With Heart is a student ran-student led nonprofit schoolwide organization in QSI which aims to foster community service with a real world impact.
+With over 250 active members, we strive to create
+opportunities where students can serve, lead, and grow together. Service With Heart unites individuals 
+from diverse backgrounds through shared values of
+teamwork, initiative, and empathy. Each project, no matter the scale, reflects our mission to make a 
+lasting, positive impact both within and beyond our campus. Through collaboration, we empower students to take active roles in shaping a more caring and connected community. Service with Heart continues to grow not only in numbers but in purpose-building a legacy of compassion and change. </text>
+</view>
+<view class="card mt24">
+    <text class="h2">Current Role: {{role || 'Not logged in'}}</text>
+    <text class="caption mt8">If you want to switch roles, log out below.</text>
+    <button class="btn mt24" bindtap="logout">Logout</button>
+  </view>
+</view>

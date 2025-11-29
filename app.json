@@ -1,0 +1,26 @@
+{
+  "pages": [
+    "pages/entry/route",
+    "pages/about/about",
+    "pages/tracker/tracker",
+    "pages/addSubject/addSubject",
+    "pages/weekGuest/weekGuest",
+    "pages/weekModerator/weekModerator"
+  ],
+  "window": {
+    "navigationBarTitleText": "Service Tracker",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#6b7280",
+    "selectedColor": "#111827",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/about/about",   "text": "About Us", "iconPath": "icons/about.png", "selectedIconPath": "icons/about-selected.png"},
+      { "pagePath": "pages/tracker/tracker", "text": "Service Tracker", "iconPath": "icons/tracker.png", "selectedIconPath": "icons/tracker-selected.png" },
+      { "pagePath": "pages/weekModerator/weekModerator", "text": "This Week", "iconPath": "icons/calendar.png", "selectedIconPath": "icons/calendar-selected.png"}
+    ]
+  }
+}

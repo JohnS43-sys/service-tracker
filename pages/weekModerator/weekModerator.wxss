@@ -1,0 +1,93 @@
+.page {
+  padding: 32rpx;
+}
+
+.headerBar {
+  text-align: center;
+  margin-bottom: 24rpx;
+}
+
+.headerTitle {
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.card {
+  background: #fff;
+  padding: 24rpx;
+  border-radius: 20rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.1);
+  margin-bottom: 24rpx;
+}
+
+.h2 {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn {
+  background: #111827;
+  color: #fff;
+  border-radius: 12rpx;
+  padding: 16rpx 24rpx;
+  font-size: 28rpx;
+}
+
+.btn.alt {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.galleryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.imgCard {
+  position: relative;
+  border-radius: 20rpx;
+  overflow: hidden;
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.15);
+}
+
+.galleryImage {
+  width: 100%;
+  height: 280rpx;
+  display: block;
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 8rpx;
+  right: 8rpx;
+  background: rgba(255, 0, 0, 0.8);
+  color: #fff;
+  border-radius: 50%;
+  width: 48rpx;
+  height: 48rpx;
+  font-size: 26rpx;
+  line-height: 48rpx;
+  text-align: center;
+}
+
+.captionBox {
+  background: rgba(255, 255, 255, 0.9);
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12rpx 20rpx;
+}
+
+.caption {
+  font-size: 26rpx;
+  color: #111827;
+  text-align: left;
+}

@@ -1,0 +1,29 @@
+<view class="page">
+  <view class="card">
+    <text class="h1">Add Subject – {{sectionName}}</text>
+
+    <form bindsubmit="submit">
+      <view class="mt16">
+        <text>Name</text>
+        <input name="name" class="input mt8" placeholder="Enter name" />
+      </view>
+
+      <view class="mt16">
+        <text>Grade level</text>
+        <picker name="grade" mode="selector" range="{{grades}}" bindchange="onPick">
+          <view class="input mt8">{{grades[gradeIndex]}}</view>
+        </picker>
+      </view>
+
+      <view class="mt16">
+        <text>Strikes (auto 0)</text>
+        <view class="input mt8">0</view>
+      </view>
+
+      <view class="mt24 row space-between">
+        <button class="btn alt" formType="reset">Reset</button>
+        <button class="btn" formType="submit">Submit</button>
+      </view>
+    </form>
+  </view>
+</view>

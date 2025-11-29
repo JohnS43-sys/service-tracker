@@ -1,0 +1,32 @@
+<view class="page">
+  <!-- Login popup -->
+  <view wx:if="{{showLogin}}" class="modal-overlay">
+    <view class="card" style="width:80%;">
+      <text class="h1">Welcome</text>
+      <text class="caption mt8">Login as Guest or Moderator</text>
+      <view class="row mt16">
+        <button class="btn" bindtap="chooseGuest">Guest</button>
+        <button class="btn alt" bindtap="chooseModerator">Moderator</button>
+      </view>
+    </view>
+  </view>
+
+  <!-- Passcode popup -->
+  <view wx:if="{{showPass}}" class="modal-overlay">
+    <view class="card" style="width:80%;">
+      <text class="h1">Moderator Passcode</text>
+      <input
+        class="input mt16"
+        placeholder="Enter passcode"
+        password
+        value="{{pass}}"
+        bindinput="onPassInput"
+      />
+      <view class="row mt16 space-between">
+        <button class="btn alt" bindtap="cancelPass">Cancel</button>
+        <button class="btn" bindtap="confirmPass">OK</button>
+      </view>
+      <text wx:if="{{invalid}}" class="caption mt16" style="color:#b91c1c;">Invalid passcode.</text>
+    </view>
+  </view>
+</view>

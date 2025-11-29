@@ -1,0 +1,94 @@
+<view class="page">
+  <!-- Login popup -->
+  <view wx:if="{{showLogin}}" class="modal-overlay">
+    <view class="card" style="width:80%;">
+      <text class="h1">Login</text>
+      <text class="caption mt8">Choose a role to continue.</text>
+      <view class="row mt16">
+        <button class="btn" bindtap="chooseGuest">Guest</button>
+        <button class="btn alt" bindtap="chooseModerator">Moderator</button>
+      </view>
+    </view>
+  </view>
+
+  <!-- Passcode popup -->
+  <view wx:if="{{showPass}}" class="modal-overlay">
+    <view class="card" style="width:80%;">
+      <text class="h1">Passcode</text>
+      <input
+        class="input mt16"
+        placeholder="Enter passcode"
+        password
+        value="{{pass}}"
+        bindinput="onPassInput"
+      />
+      <view class="row mt16 space-between">
+        <button class="btn alt" bindtap="cancelPass">Cancel</button>
+        <button class="btn" bindtap="confirmPass">OK</button>
+      </view>
+      <text wx:if="{{invalid}}" class="caption mt16" style="color:#b91c1c;">Invalid passcode.</text>
+    </view>
+  </view>
+
+  <!-- Tracker content -->
+  <view class="card">
+    <text class="h2">Role: {{role || 'guest'}}</text>
+    <text class="caption mt8">Tap a section to expand. Guests see read-only; Moderators can add hours and subjects.</text>
+  </view>
+
+  <block wx:for="{{sections}}" wx:key="key">
+    <view class="card">
+      <view class="row space-between" bindtap="toggle" data-key="{{item.key}}">
+        <text class="sectionTitle">{{item.name}}</text>
+        <text>{{item.open ? '▲' : '▼'}}</text>
+      </view>
+
+      <view wx:if="{{item.open}}" class="mt16">
+        <block wx:for="{{item.subjects}}" wx:key="name">
+          <view class="row space-between mt8">
+            <view>
+              <text style="font-weight:600;">{{sub.name}}</text>
+              <view class="mt8">
+                <text class="badge">Grade: {{sub.grade}}</text>
+                <text class="badge mt8">Hours: {{sub.hours}}</text>
+                <text class="badge mt8" wx:if="{{sub.hours >= 35}}">Benchmark: Yes</text>
+                <text class="badge red mt8" wx:if="{{sub.hours < 35}}">Benchmark: No</text>
+                <text class="badge mt8">Tier: {{tier(sub.hours, sub.hours >= 35)}}</text>
+                <text class="badge mt8">Strikes: {{sub.strikes}}</text>
+              </view>
+            </view>
+
+            <view wx:if="{{role === 'moderator'}}" style="width:260rpx;">
+              <input
+                class="input"
+                type="number"
+                placeholder="Hours"
+                data-name="{{sub.name}}"
+                data-key="{{item.key}}"
+                bindinput="onHourInput"
+              />
+              <button
+                class="btn mt8"
+                data-name="{{sub.name}}"
+                data-key="{{item.key}}"
+                bindtap="applyHours"
+              >Add Hours</button>
+            </view>
+          </view>
+          <view style="height:2rpx; background:#e5e7eb; margin-top:16rpx;"></view>
+        </block>
+
+        <view class="row mt16 space-between">
+          <text class="small">Subjects: {{item.subjects.length}}</text>
+          <button
+            class="btn"
+            wx:if="{{role === 'moderator'}}"
+            bindtap="addSubject"
+            data-key="{{item.key}}"
+            data-name="{{item.name}}"
+          >Add Subject</button>
+        </view>
+      </view>
+    </view>
+  </block>
+</view>

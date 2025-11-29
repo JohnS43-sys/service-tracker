@@ -1,0 +1,27 @@
+{
+  "miniprogramRoot": "",
+  "compileType": "miniprogram",
+  "projectname": "service-tracker",
+  "description": "Service With Heart – Service Tracker",
+  "appid": "wxd26215aeb2c97def",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "libVersion": "3.10.2",
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "condition": {},
+  "editorSetting": {
+    "tabIndent": "auto",
+    "tabSize": 2
+  }
+}

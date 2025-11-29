@@ -1,0 +1,74 @@
+/* pages/entry/route.wxss */
+
+/* Reuse shared styles from app.wxss */
+.page {
+  padding: 40rpx;
+}
+
+/* Card container for modals */
+.card {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.1);
+}
+
+/* Overlay background for popups */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Buttons */
+.btn {
+  background: #111827;
+  color: #fff;
+  border-radius: 12rpx;
+  padding: 20rpx 36rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-right: 16rpx;
+}
+.btn.alt {
+  background: #374151;
+}
+
+/* Text */
+.h1 {
+  font-size: 40rpx;
+  font-weight: 700;
+}
+.caption {
+  font-size: 26rpx;
+  color: #6b7280;
+}
+
+/* Input field */
+.input {
+  border: 2rpx solid #e5e7eb;
+  border-radius: 10rpx;
+  padding: 16rpx;
+  width: 100%;
+  font-size: 28rpx;
+  margin-top: 12rpx;
+}
+
+/* Layout helpers */
+.row {
+  display: flex;
+  align-items: center;
+}
+.space-between {
+  justify-content: space-between;
+}
+.mt8 { margin-top: 8rpx; }
+.mt16 { margin-top: 16rpx; }
+.mt24 { margin-top: 24rpx; }

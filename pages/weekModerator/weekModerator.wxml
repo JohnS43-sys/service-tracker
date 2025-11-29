@@ -1,0 +1,25 @@
+<view class="page">
+  <view class="headerBar">
+    <text class="headerTitle">This Week – Moderator</text>
+  </view>
+
+  <view class="card">
+    <text class="h2">Manage uploads</text>
+    <view class="row mt16 space-between">
+      <button class="btn" bindtap="add">Add Content</button>
+      <button class="btn alt" bindtap="sortByRecent">Sort by Recent</button>
+    </view>
+  </view>
+
+  <view class="galleryGrid">
+    <block wx:for="{{items}}" wx:key="id">
+      <view class="imgCard">
+        <image mode="aspectFill" src="{{item.url}}" class="galleryImage" />
+        <button class="deleteBtn" data-id="{{item.id}}" bindtap="remove">✕</button>
+        <view class="captionBox">
+          <text class="caption">{{item.caption}}</text>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>
