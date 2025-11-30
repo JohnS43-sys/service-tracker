@@ -18,9 +18,9 @@
     "backgroundColor": "#ffffff",
     "borderStyle": "black",
     "list": [
-      { "pagePath": "pages/about/about",   "text": "About Us", "iconPath": "icons/about.png", "selectedIconPath": "icons/about-selected.png"},
-      { "pagePath": "pages/tracker/tracker", "text": "Service Tracker", "iconPath": "icons/tracker.png", "selectedIconPath": "icons/tracker-selected.png" },
-      { "pagePath": "pages/weekModerator/weekModerator", "text": "This Week", "iconPath": "icons/calendar.png", "selectedIconPath": "icons/calendar-selected.png"}
+      { "pagePath": "pages/about/about",   "text": "About Us", "iconPath": "icons/about-selected.png", "selectedIconPath": "icons/about.png"},
+      { "pagePath": "pages/tracker/tracker", "text": "Service Tracker", "iconPath": "icons/tracker-selected.png", "selectedIconPath": "icons/tracker.png" },
+      { "pagePath": "pages/weekModerator/weekModerator", "text": "This Week", "iconPath": "icons/calendar-selected.png", "selectedIconPath": "icons/calendar.png"}
     ]
   }
 }
